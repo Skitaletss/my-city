@@ -1,0 +1,179 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.app {
+  min-height: 100vh;
+}
+
+.main-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.city-card {
+  background: white;
+  border-radius: 8px;
+  padding: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.city-card h2 {
+  color: #333;
+  font-size: 28px;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #667eea;
+  padding-bottom: 10px;
+}
+
+.city-card h3 {
+  color: #444;
+  font-size: 22px;
+  margin-top: 30px;
+  margin-bottom: 15px;
+}
+
+.city-header-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-align: center;
+}
+
+.city-title {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.city-subtitle {
+  font-size: 20px;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+.city-header-card .info-grid {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.city-header-card .label {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.city-header-card .value {
+  color: white;
+  font-weight: bold;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.label {
+  color: #666;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.value {
+  color: #333;
+  font-size: 18px;
+}
+
+.description-content {
+  line-height: 1.8;
+}
+
+.description-content p {
+  margin-bottom: 15px;
+  color: #555;
+  font-size: 16px;
+  text-align: justify;
+}
+
+.description-content strong {
+  color: #333;
+}
+
+.inline-image {
+  margin: 40px 0;
+  text-align: center;
+}
+
+.inline-image img {
+  width: 100%;
+  max-width: 1200px;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 968px) {
+  .main-content {
+    padding: 30px 15px;
+  }
+
+  .city-title {
+    font-size: 36px;
+  }
+
+  .city-subtitle {
+    font-size: 16px;
+  }
+
+  .city-card {
+    padding: 20px;
+  }
+
+  .city-card h2 {
+    font-size: 22px;
+  }
+
+  .city-card h3 {
+    font-size: 20px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .description-content p {
+    text-align: left;
+  }
+
+  .inline-image {
+    margin: 30px 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .city-title {
+    font-size: 28px;
+  }
+
+  .description-content p {
+    font-size: 15px;
+  }
+
+  .inline-image {
+    margin: 20px 0;
+  }
+}
